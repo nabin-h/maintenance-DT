@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this code."
+type: software
+title: "maintenance-DT"
+authors:
+  - family-names: Nepali
+    given-names: Nabin
+  - family-names: Krishnamoorti
+    given-names: Ramanan
+  - family-names: Xiang
+    given-names: Yisha
+repository-code: "https://github.com/nabin-h/maintenance-DT"
+preferred-citation:
+  type: article
+  title: "Multi-Component Condition-Based Maintenance using Transformer-Based Offline Reinforcement Learning Approach"
+  authors:
+    - family-names: Nepali
+      given-names: Nabin
+    - family-names: Krishnamoorti
+      given-names: Ramanan
+    - family-names: Xiang
+      given-names: Yisha

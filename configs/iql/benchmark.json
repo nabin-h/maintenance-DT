@@ -1,0 +1,4 @@
+{
+  "script": "run_iql_gamma_v3_multiseed_suite.py",
+  "args": ["--seeds", "123,234,345,456,567", "--max_steps", "100000", "--selection_start_step", "80000", "--expectile", "0.7", "--temperature", "3.0", "--tqdm"]
+}

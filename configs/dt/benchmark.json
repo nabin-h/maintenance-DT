@@ -1,0 +1,4 @@
+{
+  "script": "scripts/run_dt_gamma_v3_eight_setup_batch.py",
+  "args": ["--tqdm"]
+}

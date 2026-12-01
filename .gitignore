@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+*.egg-info/
+build/
+dist/
+/datasets_*/
+/policies/
+/configs/generated/
+runs/
+outputs/
+Seed runs/
+information_results/
+*.pt
+*.pth
+*.pkl
+*.zip
+*.npz

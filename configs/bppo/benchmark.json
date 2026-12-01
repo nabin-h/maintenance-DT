@@ -1,0 +1,4 @@
+{
+  "script": "scripts/run_gamma_v3_bppo_faithful_full.py",
+  "args": ["--seeds", "123,456,789", "--device", "cuda", "--resume"]
+}

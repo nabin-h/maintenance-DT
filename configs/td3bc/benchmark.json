@@ -1,0 +1,4 @@
+{
+  "script": "scripts/run_gamma_v3_td3bc_full_benchmark.py",
+  "args": ["--seeds", "123,234,345,456,789", "--device", "cuda", "--resume", "--tqdm"]
+}

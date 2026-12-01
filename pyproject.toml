@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maintenance-DT"
+version = "0.1.0"
+description = "Decision Transformer for multi-component condition-based maintenance"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "gym==0.26.2",
+    "numpy==1.26.4",
+    "torch==2.5.1",
+    "tqdm==4.66.1",
+    "matplotlib==3.8.3",
+]
+
+[project.scripts]
+maintenance-dt-train = "maintenance_dt.train:main"
+
+[project.optional-dependencies]
+iql = [
+    "absl-py==2.1.0",
+    "scipy==1.11.4",
+    "ml-collections==0.1.1",
+    "tensorboardX==2.6.2.2",
+    "jax==0.4.23",
+    "jaxlib==0.4.23",
+    "flax==0.7.5",
+    "optax==0.1.8",
+    "orbax-checkpoint==0.5.2",
+    "chex==0.1.85",
+    "tensorflow-probability==0.23.0",
+]
+td3bc = []
+bppo = ["tensorboardX==2.6.2.2"]
+bounds = ["scipy==1.11.4"]
+dev = ["pytest>=8,<9"]
+all = ["maintenance-DT[iql,td3bc,bppo,bounds]"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["maintenance_dt*"]
